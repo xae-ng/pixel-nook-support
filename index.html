@@ -1,3 +1,104 @@
 <!doctype html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pixel Nook | Player help</title>
-<style>html{color-scheme:light dark}body{max-width:38rem;margin:10vh auto;padding:0 1.5rem;font:1.1rem/1.65 system-ui,sans-serif}h1{line-height:1.1}a{color:inherit}</style><main><h1>Pixel Nook</h1><p>A little home. A little companion.</p><nav aria-label="Player help"><p><a href="support.html">Player support</a></p><p><a href="privacy.html">Privacy Policy</a></p></nav></main></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Help &amp; Privacy · Pixel Nook</title>
+  <style>
+    html {
+      color-scheme: light dark;
+      --background: #fff7ec;
+      --text: #402c23;
+      --brand: #834325;
+      --link: #7f351c;
+      --card: #faf0e3;
+      --card-hover: #f4e4d3;
+      --border: #ddc3ab;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      html {
+        --background: #201813;
+        --text: #ffedd5;
+        --brand: #ffb575;
+        --link: #ffb575;
+        --card: #2d2119;
+        --card-hover: #3b2a1e;
+        --border: #624630;
+      }
+    }
+
+    body {
+      max-width: 42rem;
+      margin: 3rem auto;
+      padding: 0 1.25rem 3rem;
+      background: var(--background);
+      color: var(--text);
+      font: 1.05rem/1.6 system-ui, sans-serif;
+    }
+
+    header {
+      color: var(--brand);
+      font-weight: 700;
+    }
+
+    h1 { line-height: 1.15; }
+    p { margin: .2rem 0; }
+
+    .help-links {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: .75rem;
+      margin-block-start: 1.5rem;
+    }
+
+    .help-links a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: .9rem 1rem;
+      border: 1px solid var(--border);
+      border-radius: .75rem;
+      background: var(--card);
+      color: var(--link);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .help-links a:hover {
+      background: var(--card-hover);
+      text-decoration: underline;
+    }
+
+    .help-links a:focus-visible {
+      outline: 2px solid var(--link);
+      outline-offset: 3px;
+    }
+
+    .chevron {
+      flex: 0 0 .4rem;
+      width: .4rem;
+      height: .4rem;
+      border: solid currentColor;
+      border-width: 2px 2px 0 0;
+      transform: rotate(45deg);
+    }
+
+    @media (max-width: 30rem) {
+      .help-links { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>Pixel Nook</header>
+  <main>
+    <h1>Help &amp; Privacy</h1>
+    <p>A little home. A little companion.</p>
+    <nav class="help-links" aria-label="Player help">
+      <a href="support.html">Player support <span class="chevron" aria-hidden="true"></span></a>
+      <a href="privacy.html">Privacy Policy <span class="chevron" aria-hidden="true"></span></a>
+    </nav>
+  </main>
+</body>
+</html>
